@@ -1,0 +1,65 @@
+export const hotelCarouselStyles = {
+  section: {
+    mb: 5,
+  },
+  header: {
+    display: "flex",
+    alignItems: "center",
+    mb: 2,
+  },
+  country: {
+    fontWeight: 700,
+    fontSize: "1.3rem",
+    position: "relative",
+    pl: 1.5,
+    "&::before": {
+      content: '""',
+      position: "absolute",
+      left: 0,
+      top: "50%",
+      transform: "translateY(-50%)",
+      width: 4,
+      height: "1.1em",
+      borderRadius: 2,
+      backgroundColor: "secondary.main",
+    },
+  },
+  viewport: {
+    position: "relative",
+  },
+  arrowBtn: {
+    position: "absolute",
+    top: 235,
+    transform: "translateY(-50%)",
+    zIndex: 5,
+    width: 44,
+    height: 44,
+    bgcolor: "background.paper",
+    color: "primary.main",
+    border: "1px solid",
+    borderColor: "divider",
+    boxShadow: "0 6px 18px rgba(0,0,0,0.18)",
+    "&:hover": {
+      bgcolor: "background.paper",
+      transform: "translateY(-50%) scale(1.08)",
+    },
+    transition: "transform 0.18s ease",
+  },
+  arrowLeft: {
+    left: -22,
+  },
+  arrowRight: {
+    right: -22,
+  },
+  track: {
+    display: "flex",
+    gap: 3,
+    overflowX: "auto",
+    scrollSnapType: "x proximity",
+    pb: 1,
+    px: 0.5,
+    "& > *": { scrollSnapAlign: "start" },
+    scrollbarWidth: "none",
+    "&::-webkit-scrollbar": { display: "none" },
+  },
+};

@@ -1,0 +1,56 @@
+services:
+
+  frontend:
+    build:
+      context: ./HR-Frontend
+      dockerfile: Dockerfile
+    container_name: hrs_frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./HR-Frontend:/app
+      - /app/node_modules
+    env_file:
+      - ./HR-Frontend/.env
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+    depends_on:
+      - backend
+    networks:
+      - hrs_network
+
+  backend:
+    build:
+      context: ./HR-Backend
+      dockerfile: Dockerfile
+    container_name: hrs_backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./HR-Backend:/app
+      - /app/node_modules
+    env_file:
+      - ./HR-Backend/.env
+    environment:
+      - AI_BACKEND=http://ai_service:8000/api
+      - CHOKIDAR_USEPOLLING=true
+    depends_on:
+      - ai_service
+    networks:
+      - hrs_network
+
+  ai_service:
+    build:
+      context: ./AI-Backend
+      dockerfile: Dockerfile
+    container_name: hrs_ai
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./AI-Backend:/app
+    networks:
+      - hrs_network
+
+networks:
+  hrs_network:
+    driver: bridge

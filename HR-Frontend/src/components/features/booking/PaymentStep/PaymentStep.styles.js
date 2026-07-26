@@ -1,0 +1,77 @@
+export const paymentStepStyles = {
+  wrap: {
+    border: "1px solid",
+    borderColor: "divider",
+    borderRadius: 3,
+    p: { xs: 2.5, md: 3.5 },
+    bgcolor: "background.paper",
+  },
+  title: {
+    fontWeight: 700,
+  },
+  subtitle: {
+    color: "text.secondary",
+    fontSize: "0.9rem",
+    mt: 0.5,
+    mb: 3,
+  },
+  options: {
+    display: "flex",
+    flexDirection: "column",
+    gap: 1.5,
+  },
+  option: (selected) => ({
+    display: "flex",
+    alignItems: "center",
+    gap: 1.75,
+    p: 2,
+    borderRadius: 2,
+    cursor: "pointer",
+    border: "2px solid",
+    borderColor: selected ? "secondary.main" : "divider",
+    backgroundColor: selected ? "action.hover" : "transparent",
+    transition: "border-color 0.2s ease, background-color 0.2s ease",
+    "& > svg": { color: "secondary.main", flexShrink: 0 },
+    "&:hover": { borderColor: "secondary.main" },
+  }),
+  optionText: {
+    flex: 1,
+    minWidth: 0,
+  },
+  optionTitle: {
+    fontWeight: 600,
+  },
+  optionHint: {
+    fontSize: "0.82rem",
+    color: "text.secondary",
+  },
+  radioEmpty: {
+    width: 20,
+    height: 20,
+    borderRadius: "50%",
+    border: "2px solid",
+    borderColor: "divider",
+    flexShrink: 0,
+  },
+  cardConfirmBox: {
+    mt: 2.5,
+    p: 2,
+    borderRadius: 2,
+    bgcolor: "action.hover",
+    display: "flex",
+    flexDirection: "column",
+    gap: 0.5,
+  },
+  cardNote: {
+    fontSize: "0.8rem",
+    color: "text.secondary",
+    fontStyle: "italic",
+    pl: 0.5,
+  },
+  actions: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    mt: 3.5,
+  },
+};

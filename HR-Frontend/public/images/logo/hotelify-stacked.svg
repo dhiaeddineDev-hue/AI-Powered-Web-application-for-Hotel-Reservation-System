@@ -1,0 +1,9 @@
+<svg width="200" height="176" viewBox="0 0 200 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hotelify - AI-powered stays">
+  <rect x="52" y="0" width="96" height="96" rx="22" fill="#0B1F3A"/>
+  <rect x="80" y="30" width="10" height="40" rx="3" fill="#FFFFFF"/>
+  <rect x="110" y="30" width="10" height="40" rx="3" fill="#FFFFFF"/>
+  <rect x="80" y="45" width="40" height="9" rx="3" fill="#C9A24B"/>
+  <circle cx="115" cy="26" r="7" fill="#C9A24B"/>
+  <text x="100" y="138" text-anchor="middle" font-family="Poppins, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#0B1F3A">Hotel<tspan fill="#C9A24B">ify</tspan></text>
+  <text x="100" y="162" text-anchor="middle" font-family="Poppins, Segoe UI, sans-serif" font-size="11" font-weight="500" fill="#5A6478" letter-spacing="2">AI-POWERED STAYS</text>
+</svg>

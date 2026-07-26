@@ -1,0 +1,202 @@
+export const myReviewCardStyles = {
+  card: {
+    border: "1px solid",
+    borderColor: "divider",
+    borderRadius: 3,
+    p: 2.5,
+    bgcolor: "background.paper",
+    transition: "box-shadow 0.2s ease",
+    "&:hover": { boxShadow: "0 8px 24px rgba(0,0,0,0.10)" },
+  },
+  hotelRow: {
+    display: "flex",
+    gap: 2,
+  },
+  imageWrap: {
+    width: 110,
+    height: 110,
+    borderRadius: 2,
+    overflow: "hidden",
+    flexShrink: 0,
+    bgcolor: "action.hover",
+  },
+  image: {
+    width: "100%",
+    height: "100%",
+    objectFit: "cover",
+    display: "block",
+  },
+  noImage: {
+    width: "100%",
+    height: "100%",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    color: "text.disabled",
+    fontSize: "0.75rem",
+  },
+  hotelInfo: {
+    flex: 1,
+    minWidth: 0,
+  },
+  hotelName: {
+    fontWeight: 700,
+    fontSize: "1.05rem",
+  },
+  location: {
+    display: "flex",
+    alignItems: "center",
+    gap: 0.5,
+    color: "text.secondary",
+    mt: 0.5,
+  },
+  locationText: {
+    fontSize: "0.82rem",
+  },
+  roomRow: {
+    mt: 1.25,
+  },
+  roomNameRow: {
+    display: "flex",
+    alignItems: "center",
+    gap: 0.5,
+    "& svg": { color: "secondary.main" },
+  },
+  roomName: {
+    fontWeight: 600,
+    fontSize: "0.9rem",
+  },
+  beds: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: 1.5,
+    mt: 0.5,
+  },
+  bedItem: {
+    display: "flex",
+    alignItems: "center",
+    gap: 0.5,
+    color: "text.secondary",
+    "& svg": { color: "secondary.main" },
+  },
+  bedText: {
+    fontSize: "0.8rem",
+    textTransform: "capitalize",
+  },
+  divider: {
+    my: 2,
+  },
+  reviewHeader: {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 1,
+    flexWrap: "wrap",
+    mb: 1.25,
+  },
+  reviewBadges: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    width: "100%",
+    gap: 1,
+    flexWrap: "wrap",
+  },
+  starRow: {
+    display: "inline-flex",
+    alignItems: "center",
+  },
+  headerRight: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "flex-end",
+    gap: 0.5,
+  },
+  ratingsContent: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    gap: 1,
+  },
+  tooltipInner: {
+    display: "flex",
+    alignItems: "center",
+    gap: 0.5,
+    fontWeight: 600,
+  },
+  starRow: {
+    display: "inline-flex",
+    alignItems: "center",
+  },
+  stars: {
+    color: "#C9A24B",
+    "& .MuiRating-iconEmpty": { color: "#C9A24B" },
+  },
+  categoriesBadge: (color) => ({
+    display: "inline-flex",
+    alignItems: "center",
+    gap: 0.4,
+    px: 1,
+    py: 0.4,
+    borderRadius: 1.5,
+    color: "#fff",
+    backgroundColor: color,
+    cursor: "default",
+  }),
+  categoriesScore: {
+    fontSize: "0.85rem",
+    fontWeight: 700,
+  },
+  date: {
+    fontSize: "0.78rem",
+    color: "text.secondary",
+  },
+  comment: {
+    color: "text.primary",
+    lineHeight: 1.6,
+  },
+  actions: {
+    display: "flex",
+    justifyContent: "flex-end",
+    gap: 1,
+    mt: 2,
+  },
+  popover: {
+    p: 2,
+    width: 280,
+    borderRadius: 2.5,
+    boxShadow: "0 12px 32px rgba(0,0,0,0.18)",
+  },
+  popoverTitle: {
+    fontWeight: 700,
+    fontSize: "0.9rem",
+    mb: 1.5,
+  },
+  popoverRow: {
+    mb: 1.1,
+    "&:last-of-type": { mb: 0 },
+  },
+  popoverRowHeader: {
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    mb: 0.4,
+  },
+  popoverLabel: {
+    fontSize: "0.8rem",
+    fontWeight: 500,
+  },
+  popoverScore: {
+    fontSize: "0.8rem",
+    fontWeight: 700,
+  },
+  popoverBar: (color) => ({
+    height: 6,
+    borderRadius: 3,
+    bgcolor: "action.hover",
+    "& .MuiLinearProgress-bar": {
+      backgroundColor: color,
+      borderRadius: 3,
+    },
+  }),
+};

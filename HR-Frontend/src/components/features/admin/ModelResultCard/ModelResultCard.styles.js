@@ -1,0 +1,91 @@
+export const modelResultCardStyles = {
+  card: {
+    p: 3,
+    borderRadius: 3,
+    border: "1px solid",
+    borderColor: "divider",
+    bgcolor: "background.paper",
+    display: "flex",
+    flexDirection: "column",
+    gap: 2.5,
+    height: "100%",
+  },
+  header: {
+    display: "flex",
+    alignItems: "center",
+    gap: 1.75,
+  },
+  iconWrap: (accent) => ({
+    width: 52,
+    height: 52,
+    borderRadius: 2.5,
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    bgcolor: `${accent || "#0B1F3A"}14`,
+    color: accent || "#0B1F3A",
+    flexShrink: 0,
+    "& svg": { fontSize: 28 },
+  }),
+  headerText: {
+    minWidth: 0,
+  },
+  titleRow: {
+    display: "flex",
+    alignItems: "center",
+    gap: 1,
+    flexWrap: "wrap",
+  },
+  name: {
+    fontWeight: 700,
+    fontSize: "1.25rem",
+  },
+  algoChip: (accent) => ({
+    fontWeight: 700,
+    fontSize: "0.72rem",
+    bgcolor: `${accent || "#C9A24B"}1A`,
+    color: accent || "#9A7B2E",
+  }),
+  task: {
+    fontSize: "0.85rem",
+    color: "text.secondary",
+    mt: 0.25,
+  },
+  description: {
+    color: "text.secondary",
+    lineHeight: 1.65,
+    fontSize: "0.92rem",
+  },
+  datasetRow: {
+    display: "flex",
+    alignItems: "center",
+    gap: 1,
+    p: 1.25,
+    borderRadius: 2,
+    bgcolor: "action.hover",
+  },
+  datasetLabel: {
+    fontSize: "0.72rem",
+    fontWeight: 700,
+    textTransform: "uppercase",
+    letterSpacing: 0.4,
+    color: "text.secondary",
+  },
+  datasetValue: {
+    fontSize: "0.88rem",
+    fontWeight: 600,
+  },
+  metricsGrid: {
+    display: "grid",
+    gridTemplateColumns: { xs: "1fr 1fr", sm: "repeat(3, 1fr)" },
+    gap: 1.5,
+  },
+  chartSection: {
+    mt: 0.5,
+  },
+  chartTitle: {
+    fontWeight: 700,
+    fontSize: "0.95rem",
+    mb: 1,
+  },
+};

@@ -1,0 +1,60 @@
+export const kpiCardStyles = {
+  card: {
+    p: 2.5,
+    borderRadius: 3,
+    border: "1px solid",
+    borderColor: "divider",
+    bgcolor: "background.paper",
+    display: "flex",
+    flexDirection: "column",
+    gap: 0.5,
+    height: "100%",
+    transition: "box-shadow 0.2s ease, transform 0.2s ease",
+    "&:hover": {
+      boxShadow: "0 8px 24px rgba(0,0,0,0.08)",
+      transform: "translateY(-2px)",
+    },
+  },
+  top: {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    mb: 1,
+  },
+  iconWrap: (accent) => ({
+    width: 44,
+    height: 44,
+    borderRadius: 2,
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    bgcolor: `${accent || "#0B1F3A"}14`,
+    color: accent || "#0B1F3A",
+    "& svg": { fontSize: 24 },
+  }),
+  trend: (up) => ({
+    display: "flex",
+    alignItems: "center",
+    gap: 0.25,
+    color: up ? "#1A8754" : "#D9534F",
+  }),
+  trendText: {
+    fontSize: "0.82rem",
+    fontWeight: 700,
+  },
+  value: {
+    fontWeight: 700,
+    fontSize: "1.7rem",
+    lineHeight: 1.1,
+  },
+  label: {
+    fontSize: "0.85rem",
+    color: "text.secondary",
+    fontWeight: 600,
+  },
+  sub: {
+    fontSize: "0.78rem",
+    color: "text.secondary",
+    mt: 0.25,
+  },
+};

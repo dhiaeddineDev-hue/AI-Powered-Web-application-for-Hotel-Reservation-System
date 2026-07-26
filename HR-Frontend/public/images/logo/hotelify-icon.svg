@@ -1,0 +1,7 @@
+<svg width="84" height="84" viewBox="0 0 84 84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hotelify">
+  <rect x="0" y="0" width="84" height="84" rx="20" fill="#0B1F3A"/>
+  <rect x="24" y="26" width="9" height="36" rx="3" fill="#FFFFFF"/>
+  <rect x="51" y="26" width="9" height="36" rx="3" fill="#FFFFFF"/>
+  <rect x="24" y="40" width="36" height="8" rx="3" fill="#C9A24B"/>
+  <circle cx="55.5" cy="22" r="6.5" fill="#C9A24B"/>
+</svg>

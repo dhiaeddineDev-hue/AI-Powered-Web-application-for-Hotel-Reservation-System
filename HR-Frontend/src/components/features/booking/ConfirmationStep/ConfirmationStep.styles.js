@@ -1,0 +1,75 @@
+export const confirmationStepStyles = {
+  wrap: {
+    border: "1px solid",
+    borderColor: "divider",
+    borderRadius: 3,
+    p: { xs: 2.5, md: 3.5 },
+    bgcolor: "background.paper",
+    textAlign: "center",
+  },
+  title: {
+    fontWeight: 700,
+    textAlign: "left",
+  },
+  subtitle: {
+    color: "text.secondary",
+    fontSize: "0.9rem",
+    mt: 0.5,
+    mb: 3,
+    textAlign: "left",
+  },
+  infoBox: {
+    display: "flex",
+    alignItems: "flex-start",
+    gap: 1,
+    p: 2,
+    borderRadius: 2,
+    bgcolor: "action.hover",
+    color: "text.secondary",
+    mb: 3,
+    textAlign: "left",
+    "& svg": { color: "secondary.main", flexShrink: 0, mt: "2px" },
+  },
+  infoText: {
+    fontSize: "0.88rem",
+  },
+  choiceActions: {
+    display: "flex",
+    flexDirection: "column",
+    gap: 1.5,
+  },
+  backRow: {
+    display: "flex",
+    justifyContent: "flex-start",
+    mt: 2,
+  },
+  successIcon: (confirmed) => ({
+    display: "flex",
+    justifyContent: "center",
+    color: confirmed ? "#1A8754" : "#E0883B",
+    mb: 1.5,
+  }),
+  successTitle: {
+    fontWeight: 700,
+    mb: 2,
+  },
+  statusChips: {
+    display: "flex",
+    justifyContent: "center",
+    gap: 1.5,
+    flexWrap: "wrap",
+    mb: 2,
+  },
+  successText: {
+    color: "text.secondary",
+    maxWidth: 440,
+    mx: "auto",
+    mb: 3,
+  },
+  successActions: {
+    display: "flex",
+    justifyContent: "center",
+    gap: 2,
+    flexWrap: "wrap",
+  },
+};
