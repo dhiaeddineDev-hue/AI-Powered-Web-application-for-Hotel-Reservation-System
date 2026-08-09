@@ -1,0 +1,13 @@
+Import Models:
+node ./seeds/generalSeeder.js -impAll
+node ./seeds/reservationSeeder.js -impReservation 2026
+node ./seeds/reservationSeeder.js -impReview
+node ./seeds/timeSeeder.js -impTimeFactors 2026
+node ./seeds/timeSeeder.js -impPriceHistory 2026
+
+Remove Models:
+node ./seeds/generalSeeder.js -remAll 
+node ./seeds/reservationSeeder.js -remReservation 
+node ./seeds/reservationSeeder.js -remReview
+node ./seeds/timeSeeder.js -remTimeFactors 
+node ./seeds/timeSeeder.js -remPriceHistory 
