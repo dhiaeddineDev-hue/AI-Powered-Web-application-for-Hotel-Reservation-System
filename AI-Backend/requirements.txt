@@ -1,0 +1,14 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+fastapi
+uvicorn
+pandas
+joblib
+scikit-learn==1.6.1
+lightgbm==4.6.0
+numpy>=2.1,<2.3
+shap==0.50.0
+transformers==5.0.0
+dotenv
+torch
+kagglehub

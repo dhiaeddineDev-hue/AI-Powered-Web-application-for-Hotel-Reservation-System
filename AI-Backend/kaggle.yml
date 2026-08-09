@@ -1,0 +1,10 @@
+project: my-awesome-kernel
+kernel_slug: chorfidhiaeddine/my-awesome-kernel
+code_file: ai_things\train_models\price_prediction.ipynb
+accelerator: gpu
+internet: true
+privacy: private
+datasets: []
+competitions: []
+outputs:
+  download_to: .kaggle-outputs/
