@@ -122,7 +122,7 @@ This project served as the foundation for a graduation thesis, **"AI-Powered Web
 
 ## 📬 Contact
 
-Built by **Mohamed** — [LinkedIn](#) · [Portfolio](#)
+Built by **Chorfi Dhia Eddine** — [LinkedIn](#) · [Portfolio](#)
 
 ---
 
